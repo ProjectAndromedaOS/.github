@@ -5,8 +5,8 @@
   <p>This is the source code portal for <strong>Andromeda</strong>, a modern Unix operating system, originally based on illumos.</p>
 
   <p>
-    <img src="assets/illumos.svg" alt="Originally based on illumos" />
-    <img src="assets/openindiana.svg" alt="Forked from OpenIndiana" />
+    <a href="https://illumos.org"><img src="assets/illumos.svg" alt="Originally based on illumos" /></a>
+    <a href="https://openindiana.org"><img src="assets/openindiana.svg" alt="Forked from OpenIndiana" /></a>
   </p>
   <p><a href="#source-code">Source Code</a> &nbsp;·&nbsp; <a href="#issue-tracker">Issue Tracker</a> &nbsp;·&nbsp; <a href="#community">Community</a></p>
   <img src="assets/divider.svg" alt="" width="850" />
